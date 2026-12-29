@@ -13,7 +13,6 @@ import numpy as np
 import numpy.linalg as linalg
 #import matplotlib.pyplot as plt
 import argparse
-#mod_nuc_dir = "/Users/james/Data/Modified_Nucleotides/Edited-Post-RED/"
 mod_nuc_dir = "./residues/"
 
 parser = argparse.ArgumentParser(description='A program that mutates residues')
